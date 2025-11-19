@@ -45,8 +45,12 @@ htmlcov/
 # Output
 output/
 *.pdf
+
+# Ignore JSON and Excel files except in sample_outputs/
 *.json
 *.xlsx
+!sample_outputs/*.json
+!sample_outputs/*.xlsx
 
 # Logs
 *.log
