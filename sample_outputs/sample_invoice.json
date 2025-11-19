@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "invoice_number": "INV-2024-0542",
+    "invoice_date": "2024-01-15",
+    "vendor_name": "Tech Supplies Inc.",
+    "customer_name": "ABC Corporation"
+  },
+  "line_items": [
+    {
+      "description": "Laptop Computer - Dell XPS 15",
+      "quantity": 3,
+      "unit_price": 1299.99,
+      "line_total": 3899.97,
+      "original_line": "Laptop Computer - Dell XPS 15    3    $1,299.99    $3,899.97"
+    },
+    {
+      "description": "Wireless Mouse - Logitech MX Master",
+      "quantity": 5,
+      "unit_price": 79.99,
+      "line_total": 399.95,
+      "original_line": "Wireless Mouse - Logitech MX Master    5    $79.99    $399.95"
+    },
+    {
+      "description": "USB-C Hub - Multiport Adapter",
+      "quantity": 3,
+      "unit_price": 49.99,
+      "line_total": 149.97,
+      "original_line": "USB-C Hub - Multiport Adapter    3    $49.99    $149.97"
+    },
+    {
+      "description": "Ergonomic Keyboard - Microsoft Surface",
+      "quantity": 3,
+      "unit_price": 119.99,
+      "line_total": 359.97,
+      "original_line": "Ergonomic Keyboard - Microsoft Surface    3    $119.99    $359.97"
+    },
+    {
+      "description": "27\" Monitor - LG UltraFine 4K",
+      "quantity": 2,
+      "unit_price": 699.99,
+      "line_total": 1399.98,
+      "original_line": "27\" Monitor - LG UltraFine 4K    2    $699.99    $1,399.98"
+    },
+    {
+      "description": "Laptop Stand - Adjustable Aluminum",
+      "quantity": 3,
+      "unit_price": 39.99,
+      "line_total": 119.97,
+      "original_line": "Laptop Stand - Adjustable Aluminum    3    $39.99    $119.97"
+    }
+  ],
+  "total": {
+    "amount": 6656.43,
+    "original_string": "$6,656.43",
+    "line": "TOTAL DUE: $6,656.43",
+    "keyword": "total[\\s:]*",
+    "confidence": 0.9
+  },
+  "calculated_subtotal": 6329.81,
+  "total_match": false,
+  "total_difference": 326.62,
+  "parsing_timestamp": "2024-01-15T14:30:22.123456",
+  "source_file": "sample_invoice.pdf",
+  "source_path": "/path/to/sample_invoice.pdf",
+  "accuracy_score": 0.87,
+  "validation_issues": [
+    "Total mismatch: calculated $6329.81, extracted $6656.43 (diff: $326.62)"
+  ],
+  "notes": [
+    "The difference between calculated subtotal and total is likely due to:",
+    "- Tax: $303.43 (estimated at 4.8%)",
+    "- Shipping: $23.19",
+    "Total breakdown: Subtotal $6,329.81 + Tax $303.43 + Shipping $23.19 = $6,656.43"
+  ]
+}
